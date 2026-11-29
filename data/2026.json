@@ -3,8 +3,48 @@
   "year": 2026,
   "source": "https://github.com/ps-lo/InfoSec-and-Tech-Black-Friday",
   "license": "CC-BY-4.0",
-  "generated": "2026-11-28T13:07:51+00:00",
+  "generated": "2026-11-29T14:51:36+00:00",
   "deals": [
+    {
+      "section": "tools",
+      "section_title": "Tools",
+      "vendor": "ProWebLook",
+      "url": "https://proweblook.com/pricing",
+      "deal": "30% off API credit packs and subscriptions.",
+      "codes": [
+        "BFCM2026"
+      ],
+      "starts": null,
+      "ends": "2026-12-16",
+      "ends_note": null,
+      "evergreen": false,
+      "ended": false,
+      "focus": "Blue / OSINT / Dev",
+      "notes": "OSINT and verification APIs + 19 tool remote MCP server.",
+      "via": "dubeychandan996",
+      "taken": false,
+      "used": false
+    },
+    {
+      "section": "tools",
+      "section_title": "Tools",
+      "vendor": "12happy",
+      "url": "https://www.12hpy.com/pricing#bf40",
+      "deal": "40% off the first year of Pro (yearly)",
+      "codes": [
+        "BF40"
+      ],
+      "starts": null,
+      "ends": "2026-12-01",
+      "ends_note": null,
+      "evergreen": false,
+      "ended": false,
+      "focus": "Dev / Blue",
+      "notes": "uptime monitoring and public status pages for websites, APIs, and cron jobs.",
+      "via": "elfbrg",
+      "taken": false,
+      "used": false
+    },
     {
       "section": "tools",
       "section_title": "Tools",
@@ -693,7 +733,7 @@
       "ends": "2026-11-28",
       "ends_note": "11:59 PM IST",
       "evergreen": false,
-      "ended": false,
+      "ended": true,
       "focus": "Cloud",
       "notes": "Cloud and IT certification prep with practice tests and hands-on labs. No code.",
       "via": null,
@@ -2079,6 +2119,24 @@
       "focus": null,
       "notes": "BF495 is $100 off the GTR9 Pro",
       "via": null,
+      "taken": false,
+      "used": false
+    },
+    {
+      "section": "hardware",
+      "section_title": "Hardware",
+      "vendor": "Grunz Box",
+      "url": "https://grunzau.com",
+      "deal": "Pre-order price $1,499 for the 64 GB local AI computer ($2,999 regular price) $20 refundable reservation.",
+      "codes": [],
+      "starts": null,
+      "ends": null,
+      "ends_note": null,
+      "evergreen": true,
+      "ended": false,
+      "focus": null,
+      "notes": "Pre-order, chip, performance, and ship dates are not yet published.",
+      "via": "behrnt-slatgng",
       "taken": false,
       "used": false
     },
