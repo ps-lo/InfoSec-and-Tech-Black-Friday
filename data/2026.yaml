@@ -313,6 +313,15 @@ sections:
         notes: "Dark web monitoring and threat intelligence: alerts when your company, domains or emails show up in breaches, stealer logs or ransomware leak sites; tracks thousands of threat actors, with API and MCP access on Pro. Starter $490 → $441/yr, Growth $990 → $891/yr, Pro $1,990 → $1,791/yr."
         via: "@DarkWebSonar"
       
+      - vendor: HOL Guard
+        url: https://hol.org/guard
+        deal: "30% off with code PROTECT-YOUR-AGENT"
+        code: "PROTECT-YOUR-AGENT"
+        evergreen: true
+        focus: Blue / AI
+        notes: "Firewall for any AI agent: checks agent tool calls before they run and blocks destructive deletes, malicious package installs, and leaks of private keys and credentials. Year-round code, no published end date. Submitted by the HOL team."
+        via: "@wondermuse"
+
   - id: courses
     title: Courses & Training
     emoji: 🎓
