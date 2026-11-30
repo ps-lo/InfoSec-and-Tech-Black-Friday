@@ -874,8 +874,8 @@ sections:
         ends: 2026-11-30
         notes: "BF495 is $100 off the GTR9 Pro"  
       - vendor: Grunz Box
-        url: https://grunzau.com
-        deal: "Pre-order price $1,499 for the 64 GB local AI computer ($2,999 regular price) $20 refundable reservation."
+        url: https://grunzai.com
+        deal: "Pre-order price $1,950 for the 64 GB local AI computer ($2,999 regular price) $20 refundable reservation."
         evergreen: true
         notes: Pre-order, chip, performance, and ship dates are not yet published.
         via: "@behrnt-slatgng"
