@@ -770,9 +770,9 @@ sections:
         taken: true
       - vendor: GenAI Security Lab
         url: https://genaisecuritylab.com/pricing
-        deal: 40% off the yearly plan and the 4-Month Pass
+        deal: Get 40% OFF the 4-Month Pass and the first year of the Yearly Plan, plus receive one FREE GSCP certification attempt (worth $199) with your Yearly Plan.
         code: "BLACKFRIDAY40"
-        ends: 2026-11-30
+        ends: 2026-12-07
         ends_note: "23:59 UTC"
         focus: Security / AI
         notes: 200+ hands-on AI security labs (prompt injection, RAG, agents, MCP). Code applies automatically at checkout.
