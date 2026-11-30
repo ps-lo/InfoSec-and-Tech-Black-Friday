@@ -15,7 +15,7 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **144 active deals** of 152 listed
 
-_Last updated: Nov 30, 2026 05:14 PST_
+_Last updated: Nov 30, 2026 13:34 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -168,7 +168,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | [PPE - Paxton P200 Dual Mode Reader](https://store.physicalexploit.com/products/paxton-p200-dual-mode-data-interpreter) | Free one-year ATLAS license ($39 value) with the reader | — | Nov 27 – Dec 1 (11:59 PM ET) | Red / Physical | One free license per order. No code. · via [@tweathers-sec](https://github.com/tweathers-sec) |
 | [Covert Instruments](https://covertinstruments.com/) | 20–30% off most tools plus free gifts | — | Dec 6 |  | Lockpicking and physical entry tools |
 | [ORICO](https://oricotechs.com/pages/black-friday-2026) | 15-20% off NAS and DAS, plus spend-more tiers | — | Dec 7 (11:59 PM PST) |  | Storage enclosures and small NAS units for homelab builds. No code. Cart-tier discounts don't apply to NAS or enclosures. |
-| [Grunz Box](https://grunzau.com) | Pre-order price $1,499 for the 64 GB local AI computer ($2,999 regular price) $20 refundable reservation. | — | Ongoing |  | Pre-order, chip, performance, and ship dates are not yet published. · via [@behrnt-slatgng](https://github.com/behrnt-slatgng) |
+| [Grunz Box](https://grunzai.com) | Pre-order price $1,950 for the 64 GB local AI computer ($2,999 regular price) $20 refundable reservation. | — | Ongoing |  | Pre-order, chip, performance, and ship dates are not yet published. · via [@behrnt-slatgng](https://github.com/behrnt-slatgng) |
 | ~~[System76](https://system76.com/)~~ | ~~Up to $200 off selected models~~ | — | Ended Nov 23 |  | Linux laptops and desktops. US customers only. |
 
 ## 3D Printing & Maker
