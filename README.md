@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**147 active deals** of 151 listed
+**148 active deals** of 152 listed
 
-_Last updated: Nov 29, 2026 06:51 PST_
+_Last updated: Nov 29, 2026 17:43 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -71,6 +71,7 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 | [AppSecD](https://dedsecops.com/pricing) | 30% off all paid plans — Starter $20 → $14/mo, Team $50 → $35/mo, Premium $200 → $140/mo, Scale $500 → $350/mo; plus a free 14-day evaluation, no card | — | Nov 17 – Dec 31 | Blue | All-in-one application security — SAST (20+ languages), DAST, SCA, secret scanning, IaC/container/Kubernetes/API testing, deduplicated with AI triage and gated in the pull request. Auto-applied at checkout, no code. · via [@ssecurityy](https://github.com/ssecurityy) |
 | [Vulnsy](https://www.vulnsy.com/) | 50% off Pro for 6 months | `BLACKFRIDAY` | Dec 31 | Red |  |
 | [Scarlet Shark](https://scarletshark.com/promo/cybermonday2026.html) | 100% OFF Basic plan for 5 months | `CyberMonday2026` | Nov 24 – Jan 30, 2027 | Blue / Security | via [@greenspark0](https://github.com/greenspark0) |
+| [HOL Guard](https://hol.org/guard) | 30% off with code PROTECT-YOUR-AGENT | `PROTECT-YOUR-AGENT` | Ongoing | Blue / AI | Firewall for any AI agent: checks agent tool calls before they run and blocks destructive deletes, malicious package installs, and leaks of private keys and credentials. Year-round code, no published end date. Submitted by the HOL team. · via [@wondermuse](https://github.com/wondermuse) |
 | ~~[Tenable Nessus](https://www.tenable.com/products/nessus)~~ | ~~35% off Tenable Nessus Professional~~ | ~~`takehalf`~~ | Ended Nov 27 |  | Vulnerability scanning solution for SMB and consultants · via [@ashu2188](https://github.com/ashu2188) |
 
 ## Courses & Training
@@ -262,6 +263,7 @@ Code (scripts, workflows) is [MIT](LICENSE). The list content and everything in 
 - [@ashu2188](https://github.com/ashu2188)
 - [@MatchDNS](https://github.com/MatchDNS)
 - [@DarkWebSonar](https://github.com/DarkWebSonar)
+- [@wondermuse](https://github.com/wondermuse)
 - [@chad-butler-git](https://github.com/chad-butler-git)
 - [@oripka](https://github.com/oripka)
 - [@GHULI3V](https://github.com/GHULI3V)
