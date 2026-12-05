@@ -322,6 +322,16 @@ sections:
         notes: "Firewall for any AI agent: checks agent tool calls before they run and blocks destructive deletes, malicious package installs, and leaks of private keys and credentials. Year-round code, no published end date. Submitted by the HOL team."
         via: "@wondermuse"
 
+      - vendor: Taskade
+        url: https://www.taskade.com/pricing
+        deal: "30% off the first invoice on a yearly plan for new subscribers"
+        code: "CYBER"
+        ends: 2026-12-31
+        ends_note: "11:59 PM Pacific"
+        focus: Dev / General
+        notes: "Taskade Genesis turns one prompt into a hosted app; Taskade EVE agents, tasks, and automations run in one workspace. Type CYBER on the payment page at checkout. Yearly Starter, Pro, Business, and Max qualify (Max monthly OK); monthly Starter, Pro, and Business do not. Not Enterprise or one-time licenses. 500 uses. Submitted by the Taskade team."
+        via: "@johnxie"
+
   - id: courses
     title: Courses & Training
     emoji: 🎓
