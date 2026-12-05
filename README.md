@@ -15,7 +15,7 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **34 active deals** of 153 listed
 
-_Last updated: Dec 5, 2026 07:57 PST_
+_Last updated: Dec 5, 2026 07:58 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -39,12 +39,12 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 |---|---|---|---|---|---|
 | [Akev](https://akev.dev/pricing) | 30% off the Pro licence (one-time, $49 → $34.30) | `BLACKFRIDAY` | Dec 6 (23:59 UTC) | Dev | Open-source HTTP(S) debugging proxy for intercepting, mocking and rewriting traffic from browsers, apps, phones and containers. · via [@akevdev](https://github.com/akevdev) |
 | [Hex-Rays](https://hex-rays.com/cyber-week-2026) | 50% off IDA Pro (individuals), 30% off IDA Pro (companies) | `CYBER50`<br>`CYBER30` | Dec 6 | Red / Blue | IDA Pro Disassembler · via [@h0ng10](https://github.com/h0ng10) |
-| [Scanify](https://scanify.to/pricing?code=BFPRO) | 50% off Pro for 3 months ($10/mo instead of $20) | `BFPRO` | Dec 9 | Blue | Link, file, QR code and IP checker with 95+ antivirus engines, domain age, redirects and a sandbox screenshot. Renews at $20/mo, cancel anytime. · via [@techkar1m](https://github.com/techkar1m) |
 | [ProWebLook](https://proweblook.com/pricing) | 30% off API credit packs and subscriptions. | `BFCM2026` | Dec 16 | Blue / OSINT / Dev | OSINT and verification APIs + 19 tool remote MCP server. · via [@dubeychandan996](https://github.com/dubeychandan996) |
 | [ExposureDrift](https://exposuredrift.com) | Early-user pre-launch offer: 50% off for a full year for the first 100 users + 15-day risk-free trial. Launches Dec 14 (end date is a placeholder) | — | Dec 30 | Blue | Continuous attack surface management - JS secret scanning, outside-in API inventory and exposure monitoring. Free DNS, headers/TLS audits and CVE/ransomware trackers available now. · via [@rxrsec](https://github.com/rxrsec) |
 | [AppSecD](https://dedsecops.com/pricing) | 30% off all paid plans — Starter $20 → $14/mo, Team $50 → $35/mo, Premium $200 → $140/mo, Scale $500 → $350/mo; plus a free 14-day evaluation, no card | — | Nov 17 – Dec 31 | Blue | All-in-one application security — SAST (20+ languages), DAST, SCA, secret scanning, IaC/container/Kubernetes/API testing, deduplicated with AI triage and gated in the pull request. Auto-applied at checkout, no code. · via [@ssecurityy](https://github.com/ssecurityy) |
 | [Taskade](https://www.taskade.com/pricing) | 30% off the first invoice on a yearly plan for new subscribers | `CYBER` | Dec 31 (11:59 PM Pacific) | Dev / General | Taskade Genesis turns one prompt into a hosted app; Taskade EVE agents, tasks, and automations run in one workspace. Type CYBER on the payment page at checkout. Yearly Starter, Pro, Business, and Max qualify (Max monthly OK); monthly Starter, Pro, and Business do not. Not Enterprise or one-time licenses. 500 uses. Submitted by the Taskade team. · via [@johnxie](https://github.com/johnxie) |
 | [Vulnsy](https://www.vulnsy.com/) | 50% off Pro for 6 months | `BLACKFRIDAY` | Dec 31 | Red |  |
+| [Scanify](https://scanify.to/pricing) | Christmas: 30% off monthly Pro; $6.99/month for 3 months, then $10/month | `CHRISTMASPRO`<br>`CHRISTMAS`<br>`CHRISTMASPASS` | Dec 4 – Jan 9, 2027 (23:59 UTC) | Blue | Link, file, QR code and IP checker. Also 50% off Lifetime Pro ($59 to $29.50) and the 7-day pass ($5 to $2.50). Monthly renews at $10/month after 3 months; cancel anytime. · via [@techkar1m](https://github.com/techkar1m) |
 | [Scarlet Shark](https://scarletshark.com/promo/cybermonday2026.html) | 100% OFF Basic plan for 5 months | `CyberMonday2026` | Nov 24 – Jan 30, 2027 | Blue / Security | via [@greenspark0](https://github.com/greenspark0) |
 | [HOL Guard](https://hol.org/guard) | 30% off with code PROTECT-YOUR-AGENT | `PROTECT-YOUR-AGENT` | Ongoing | Blue / AI | Firewall for any AI agent: checks agent tool calls before they run and blocks destructive deletes, malicious package installs, and leaks of private keys and credentials. Year-round code, no published end date. Submitted by the HOL team. · via [@wondermuse](https://github.com/wondermuse) |
 | ~~[Tenable Nessus](https://www.tenable.com/products/nessus)~~ | ~~35% off Tenable Nessus Professional~~ | ~~`takehalf`~~ | Ended Nov 27 |  | Vulnerability scanning solution for SMB and consultants · via [@ashu2188](https://github.com/ashu2188) |

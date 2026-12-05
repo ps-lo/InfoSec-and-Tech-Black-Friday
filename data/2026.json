@@ -3,7 +3,7 @@
   "year": 2026,
   "source": "https://github.com/ps-lo/InfoSec-and-Tech-Black-Friday",
   "license": "CC-BY-4.0",
-  "generated": "2026-12-05T15:57:34+00:00",
+  "generated": "2026-12-05T15:58:01+00:00",
   "deals": [
     {
       "section": "tools",
@@ -166,18 +166,20 @@
       "section": "tools",
       "section_title": "Tools",
       "vendor": "Scanify",
-      "url": "https://scanify.to/pricing?code=BFPRO",
-      "deal": "50% off Pro for 3 months ($10/mo instead of $20)",
+      "url": "https://scanify.to/pricing",
+      "deal": "Christmas: 30% off monthly Pro; $6.99/month for 3 months, then $10/month",
       "codes": [
-        "BFPRO"
+        "CHRISTMASPRO",
+        "CHRISTMAS",
+        "CHRISTMASPASS"
       ],
-      "starts": null,
-      "ends": "2026-12-09",
-      "ends_note": null,
+      "starts": "2026-12-04",
+      "ends": "2027-01-09",
+      "ends_note": "23:59 UTC",
       "evergreen": false,
       "ended": false,
       "focus": "Blue",
-      "notes": "Link, file, QR code and IP checker with 95+ antivirus engines, domain age, redirects and a sandbox screenshot. Renews at $20/mo, cancel anytime.",
+      "notes": "Link, file, QR code and IP checker. Also 50% off Lifetime Pro ($59 to $29.50) and the 7-day pass ($5 to $2.50). Monthly renews at $10/month after 3 months; cancel anytime.",
       "via": "techkar1m",
       "taken": false,
       "used": false
