@@ -13,9 +13,9 @@ Even if something makes the list, do your due diligence so you aren't getting sc
 
 **Legend:** 💖 training I've taken and liked · ✨ gear or services I've used · ~~struck through~~ means the deal has ended
 
-**19 active deals** of 153 listed
+**18 active deals** of 152 listed
 
-_Last updated: Dec 8, 2026 12:20 PST_
+_Last updated: Dec 9, 2026 02:44 PST_
 
 _Building something with this list? There's a [JSON feed](#machine-readable-feed)._
 
@@ -151,7 +151,6 @@ _Building something with this list? There's a [JSON feed](#machine-readable-feed
 
 | Vendor | Deal | Code | Dates | Focus | Notes |
 |---|---|---|---|---|---|
-| [Grunz Box](https://grunzai.com) | Pre-order price $1,950 for the 64 GB local AI computer ($2,999 regular price) $20 refundable reservation. | — | Ongoing |  | Pre-order, chip, performance, and ship dates are not yet published. · via [@behrnt-slatgng](https://github.com/behrnt-slatgng) |
 | ~~[System76](https://system76.com/)~~ | ~~Up to $200 off selected models~~ | — | Ended Nov 23 |  | Linux laptops and desktops. US customers only. |
 | ~~[Beelink](https://www.bee-link.com/pages/black-friday-cyber-monday)~~ | ~~Up to 17% off selected mini PCs and bundles~~ | ~~`BF495`~~ | Ended Nov 30 |  | BF495 is $100 off the GTR9 Pro |
 | ~~[GL.iNet](https://www.gl-inet.com/en-us/pages/early-black-friday)~~ | ~~Up to 20% off routers, Comet remote KVMs and travel routers~~ | — | Ended Nov 30 |  | OpenWrt-based routers and remote KVMs. Handy for out-of-band access to lab hardware. |
@@ -278,7 +277,6 @@ Code (scripts, workflows) is [MIT](LICENSE). The list content and everything in 
 - [@ZephrFish](https://github.com/ZephrFish)
 - [@noblevk21](https://github.com/noblevk21)
 - [@abhaybhargav](https://github.com/abhaybhargav)
-- [@behrnt-slatgng](https://github.com/behrnt-slatgng)
 - [@vanani11](https://github.com/vanani11)
 - [@ethannschwartz](https://github.com/ethannschwartz)
 - [@tomaslau](https://github.com/tomaslau)
