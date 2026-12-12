@@ -3,7 +3,7 @@
   "year": 2026,
   "source": "https://github.com/ps-lo/InfoSec-and-Tech-Black-Friday",
   "license": "CC-BY-4.0",
-  "generated": "2026-12-09T10:44:28+00:00",
+  "generated": "2026-12-12T01:27:49+00:00",
   "deals": [
     {
       "section": "tools",
@@ -927,7 +927,7 @@
       "ends": "2026-12-10",
       "ends_note": null,
       "evergreen": false,
-      "ended": false,
+      "ended": true,
       "focus": "Red / AppSec",
       "notes": "Mobile and web app security training from a pentest firm.",
       "via": null,
