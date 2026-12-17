@@ -3,7 +3,7 @@
   "year": 2026,
   "source": "https://github.com/ps-lo/InfoSec-and-Tech-Black-Friday",
   "license": "CC-BY-4.0",
-  "generated": "2026-12-12T01:27:49+00:00",
+  "generated": "2026-12-17T15:01:44+00:00",
   "deals": [
     {
       "section": "tools",
@@ -18,7 +18,7 @@
       "ends": "2026-12-16",
       "ends_note": null,
       "evergreen": false,
-      "ended": false,
+      "ended": true,
       "focus": "Blue / OSINT / Dev",
       "notes": "OSINT and verification APIs + 19 tool remote MCP server.",
       "via": "dubeychandan996",
